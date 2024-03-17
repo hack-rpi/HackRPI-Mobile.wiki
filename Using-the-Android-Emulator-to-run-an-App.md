@@ -1,9 +1,14 @@
-1. In Android Studio's main screen, click "more actions" and select "Virtual Device Manager" from the drop-down manual
-2. Click the button "Create Device"
-![image](https://github.com/hack-rpi/HackRPI-Mobile2023/assets/143843739/9b2dc521-a4de-45aa-b7ca-c59c82eac74f)
-3. Under "Select Hardware" choose the type of hardware and system you would like to run. I have chosen Pixel 6 with Android 13 "Tiramisu". If you don't have a preference, choosing along the Pixel line should be sufficient, after that, click next.
-![image](https://github.com/hack-rpi/HackRPI-Mobile2023/assets/143843739/fd24c463-42cc-4156-933d-473e7c8a7b6a)
-![image](https://github.com/hack-rpi/HackRPI-Mobile2023/assets/143843739/e087522d-3ad8-463d-9978-a221a92d36f7)
-4. Explore and configure things to your liking, after that, click finish, and you will have an Android emulator created.
-5. To run the emulator, go to Virtual Device Manager again, and click the play button next to your created emulator.
-![image](https://github.com/hack-rpi/HackRPI-Mobile2023/assets/143843739/5cf051a9-cd1f-4b14-98fa-4ecc193cdc82)
+1. Before we proceed, I have to correct the previous tutorial
+2. To use Expo GO, Pixel 6 is not a valid device, for if you would want to use Expo GO with the Android Emulator, you would have to choose a device with the play store pre=installed, as indicated by the little triangle icon shown in the picture below.
+![image](https://github.com/hack-rpi/HackRPI-Mobile/assets/143843739/dad11bdc-f835-408f-a569-27522b994d53)
+3. Run the Emulator by clicking the play button next to the correct emulator.
+![image](https://github.com/hack-rpi/HackRPI-Mobile/assets/143843739/fe2d2f40-843d-4941-a10f-df576ddfbc9f)
+4. After you have started the emulator, you would need to open VScode and run the usual npm i and npm start commands in the terminal
+5. After that, you would see from the texts that pops up showing that you need to press a to open android, and do just that in the terminal
+![image](https://github.com/hack-rpi/HackRPI-Mobile/assets/143843739/fd418a86-e09c-4d4f-9ee1-3f983c0bb43f)
+6. After you click a, it will automatically detect the Android Emulator and install Expo GO on the machine.
+7. After installation, you should be able to see the following texts.
+![image](https://github.com/hack-rpi/HackRPI-Mobile/assets/143843739/887aa934-3b2e-433e-a35f-f6c59dd3eb33)
+8. Your App should successfully show up in the Android Emulator now!
+![image](https://github.com/hack-rpi/HackRPI-Mobile/assets/143843739/4e21e9ad-cb59-4171-bd7f-0a9951532ad9)
+
